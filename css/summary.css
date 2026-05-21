@@ -1,0 +1,133 @@
+/* ============================================
+   AI Summary Page
+   ============================================ */
+
+.summary-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-6);
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.summary-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+/* ── Summary Tabs ── */
+.summary-tabs {
+  margin-bottom: var(--space-6);
+}
+
+/* ── Summary Content ── */
+.summary-content {
+  animation: fadeIn var(--transition-base) ease-out;
+}
+
+.summary-card {
+  padding: var(--space-8);
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--space-6);
+}
+
+.summary-text {
+  font-size: var(--fs-md);
+  line-height: var(--lh-relaxed);
+  color: var(--color-text);
+}
+
+.summary-text p {
+  margin-bottom: var(--space-4);
+}
+
+.summary-text h3 {
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-semi);
+  margin-bottom: var(--space-3);
+  margin-top: var(--space-6);
+  color: var(--color-text);
+}
+
+.summary-text ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.summary-text li {
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  font-size: var(--fs-base);
+  line-height: var(--lh-relaxed);
+}
+
+.summary-text li::before {
+  content: '→';
+  color: var(--color-accent-light);
+  font-weight: var(--fw-bold);
+  flex-shrink: 0;
+}
+
+/* ── Key Concepts ── */
+.concepts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+}
+
+.concept-card {
+  padding: var(--space-5);
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  border-left: 3px solid var(--color-accent);
+  transition: all var(--transition-base);
+}
+
+.concept-card:hover {
+  border-color: var(--color-accent);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.concept-title {
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semi);
+  margin-bottom: var(--space-2);
+  color: var(--color-accent-light);
+}
+
+.concept-text {
+  font-size: var(--fs-sm);
+  color: var(--color-text-secondary);
+  line-height: var(--lh-relaxed);
+}
+
+/* ── Source File Info ── */
+.source-info {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-6);
+  font-size: var(--fs-sm);
+  color: var(--color-text-secondary);
+}
+
+.source-info svg {
+  width: 16px;
+  height: 16px;
+  color: var(--color-text-muted);
+}
